@@ -1,0 +1,85 @@
+/* General Page Styling */
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f6f8;
+    color: #222;
+    margin: 0;
+    padding: 25px;
+}
+
+/* Main Heading */
+h1 {
+    color: #174f70;
+}
+
+/* Form Container */
+form {
+    background: white;
+    padding: 20px;
+    max-width: 600px;
+    border-radius: 8px;
+}
+
+/* Labels */
+label {
+    display: block;
+    margin-top: 14px;
+    font-weight: bold;
+}
+
+/* Input Fields */
+input {
+    width: 95%;
+    padding: 9px;
+    margin-top: 5px;
+    border: 1px solid #aaa;
+    border-radius: 4px;
+}
+
+/* Buttons */
+button {
+    background: #2479ad;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    margin: 15px 5px 10px 0;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+/* Button Hover */
+button:hover {
+    background: #145477;
+}
+
+/* Result */
+#result {
+    font-weight: bold;
+    font-size: 18px;
+}
+
+/* Date and Time */
+#checkTime {
+    font-size: 13px;
+    color: #555;
+}
+
+/* Grade Table */
+table {
+    border-collapse: collapse;
+    width: 100%;
+    margin-top: 15px;
+}
+
+/* Table Borders */
+th, td {
+    border: 1px solid #999;
+    padding: 10px;
+    text-align: center;
+}
+
+/* Table Header */
+th {
+    background: #174f70;
+    color: white;
+}
