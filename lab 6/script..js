@@ -187,4 +187,3 @@ function startQuiz() {
   startBtn.classList.add("hidden");
   displayQuestion();
 }
-```[cite: 14, 15]
