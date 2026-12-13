@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Explore Horizons - Lab 7 Homepage</title>
+  <!-- External CSS -->
+  <link rel="stylesheet" href="personal.css" />
+</head>
+<body>
+
+  <!-- 3. Side Navigation -->
+  <nav class="sidenav">
+    <h2>Menu</h2>
+    <a href="#hero">Home</a>
+    <a href="#signup">Sign Up</a>
+    <a href="#slideshow">Gallery</a>
+    <a href="#profile">Profile</a>
+    <a href="#progress">Progress</a>
+    <a href="#faq">FAQ</a>
+  </nav>
+
+  <!-- Main Content Wrapper -->
+  <main class="main-content">
+
+    <!-- 1. Transparent Image Text -->
+    <header id="hero" class="hero-section">
+      <div class="hero-overlay">
+        <h1>Discover Creative Web Design</h1>
+        <p>Building responsive, interactive, and modern websites with HTML, CSS &amp; JS.</p>
+      </div>
+    </header>
+
+    <!-- 2. Form on Image -->
+    <section id="signup" class="form-section">
+      <form class="signup-form" onsubmit="handleSignup(event)">
+        <h2>Join Our Community</h2>
+        <label for="name">Full Name</label>
+        <input type="text" id="name" placeholder="Enter your name" required />
+
+        <label for="email">Email Address</label>
+        <input type="email" id="email" placeholder="you@example.com" required />
+
+        <button type="submit">Sign Up</button>
+        <p id="form-message" class="form-msg"></p>
+      </form>
+    </section>
+
+    <!-- 4. Automatic Slideshow -->
+    <section id="slideshow" class="section-box">
+      <h2>Featured Showcase</h2>
+      <div class="slideshow-container">
+        <div class="slide fade">
+          <img src="alam1.jpeg" alt="Ocean view" />
+          <div class="caption">Slide 1: Coastal Escape</div>
+        </div>
+        <div class="slide fade">
+          <img src="gunung.jpeg" alt="Mountain peaks" />
+          <div class="caption">Slide 2: Mountain Peaks</div>
+        </div>
+        <div class="slide fade">
+          <img src="malam.jpeg" alt="Night sky" />
+          <div class="caption">Slide 3: Starry Night</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Profile Card -->
+    <section id="profile" class="section-box">
+      <h2>Profile Card</h2>
+      <div class="profile-card">
+        <img src="syahmi.jpeg" alt="Profile avatar" class="avatar" />
+        <h3>Nik Muhammad Syahmi Bin Zakaria</h3>
+        <p class="role">Student Mobile Computing</p>
+        <p class="hobby">Playing Futsal</p>
+        <div class="social-links">
+          <a href="https://github.com" target="_blank" rel="noopener">GitHub</a>
+          <a href="https://linkedin.com" target="_blank" rel="noopener">LinkedIn</a>
+          <a href="https://x.com" target="_blank" rel="noopener">X</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Progress Bar -->
+    <section id="progress" class="section-box">
+      <h2>Course &amp; Skill Progress</h2>
+      <p>Web-Based Development Completion (<span id="progress-label">0%</span>)</p>
+      <div class="progress-track">
+        <div id="progress-fill" class="progress-fill"></div>
+      </div>
+      <button type="button" class="small-btn" onclick="updateProgress(25)">Boost Progress (+25%)</button>
+    </section>
+
+    <!-- 7. Collapsible Section -->
+    <section id="faq" class="section-box">
+      <h2>Frequently Asked Questions</h2>
+      <button type="button" class="collapsible-btn">What tools are used in this lab?</button>
+      <div class="collapsible-content">
+        <p>This homepage uses semantic HTML5, an external CSS stylesheet, and vanilla JavaScript for interactivity.</p>
+      </div>
+
+      <button type="button" class="collapsible-btn">Can I customize the colors and theme?</button>
+      <div class="collapsible-content">
+        <p>Yes! Update the colors, fonts, and images in <code>style.css</code> and <code>index.html</code> to match your own theme.</p>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- External JavaScript -->
+  <script src="personal.js"></script>
+</body>
+</html>
